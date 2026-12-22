@@ -5,35 +5,115 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Aastha Pudasainee | Economics</title>
+  <title>Aastha Pudasainee | Environmental Compliance Economist</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 20px;
+    }
+
     body {
       font-family: Arial, sans-serif;
       max-width: 900px;
       margin: 60px auto;
+      padding: 0 20px;
       line-height: 1.6;
       color: #222;
-      padding: 0 20px;
       text-align: justify;
     }
 
-    nav {
-      margin-bottom: 30px;
+    h1, h2, h3 {
+      color: #003366;
       text-align: left;
     }
 
-    nav a {
-      margin-right: 15px;
+    h1 {
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      margin-top: 38px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+
+    a {
+      color: #003366;
+    }
+
+    a:hover {
+      color: #0077aa;
+    }
+
+    /* Main navigation */
+    .main-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 30px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .main-nav a {
+      text-decoration: none;
       font-weight: bold;
       color: #003366;
+    }
+
+    /* Professional identity */
+    .professional-brand {
+      font-size: 21px;
+      font-weight: bold;
+      color: #003366;
+      margin-top: 5px;
+      margin-bottom: 8px;
+      text-align: left;
+      letter-spacing: 0.3px;
+    }
+
+    .academic-title {
+      margin-top: 0;
+      text-align: left;
+    }
+
+    /* Profile image */
+    .profile-image {
+      width: 180px;
+      height: auto;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+
+    /* Social and professional links */
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 15px;
+      margin: 18px 0;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       text-decoration: none;
+      font-weight: bold;
     }
 
-    nav a:hover {
-      text-decoration: underline;
+    .social-links img {
+      width: 25px;
+      height: 25px;
+      object-fit: contain;
     }
 
+    /* Secondary navigation */
     .secondary-nav {
       margin: 25px 0 35px;
       padding: 12px 0;
@@ -57,67 +137,7 @@
       text-decoration: underline;
     }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 20px;
-    }
-
-    h1 {
-      margin-bottom: 5px;
-      text-align: left;
-    }
-
-    h2 {
-      margin-top: 40px;
-      color: #003366;
-      text-align: left;
-    }
-
-    h3 {
-      color: #003366;
-      text-align: left;
-    }
-
-    .profile-photo {
-      width: 180px;
-      border-radius: 6px;
-      margin-top: 20px;
-      display: block;
-    }
-
-    .icon-links {
-      margin-top: 15px;
-      margin-bottom: 25px;
-      text-align: left;
-    }
-
-    .icon-links a {
-      display: inline-block;
-      margin-right: 15px;
-    }
-
-    .icon-links img {
-      width: 36px;
-      height: 36px;
-      transition: opacity 0.2s ease;
-    }
-
-    .icon-links img:hover {
-      opacity: 0.75;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 12px;
-    }
-
-    a {
-      color: #003366;
-    }
-
+    /* Media features */
     .media-gallery {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -129,19 +149,20 @@
       text-align: center;
     }
 
-  .media-item img {
-  width: 100%;
-  height: 260px;
-  object-fit: contain;
-  border-radius: 8px;
-  background: #f5f5f5;
-}
+    .media-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #f5f5f5;
+    }
 
     .media-item p {
       margin-top: 8px;
       text-align: center;
     }
 
+    /* Personal photo gallery */
     .personal-gallery {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -149,73 +170,83 @@
       margin-top: 20px;
     }
 
-    .personal-item {
-      text-align: left;
-    }
-
-    .personal-item img {
+    .personal-gallery img {
       width: 100%;
       height: 170px;
       object-fit: cover;
       border-radius: 8px;
     }
 
-    .personal-item p {
-      font-size: 14px;
-      text-align: left;
+    .personal-gallery p {
+      text-align: center;
       margin-top: 6px;
     }
 
-    .book-movie-gallery {
+    /* Books and movies */
+    .collection-gallery {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 22px;
       margin-top: 20px;
     }
 
-    .book-movie-item {
+    .collection-item {
       text-align: center;
     }
 
-    .book-movie-item img {
-      width: 100%;
+    .collection-item img {
       max-width: 150px;
+      width: 100%;
       height: 190px;
       object-fit: contain;
       border-radius: 5px;
     }
 
-    .book-movie-item p {
-      font-size: 14px;
+    .collection-item p {
       text-align: center;
-      margin-top: 7px;
+      margin-top: 8px;
     }
 
-    .hobby-section {
-      margin-bottom: 30px;
+    /* Footer */
+    footer {
+      margin-top: 50px;
+      padding-top: 18px;
+      border-top: 1px solid #ddd;
+      color: #666;
+      font-size: 14px;
+      text-align: center;
     }
 
     .back-to-top {
       display: block;
-      margin-top: 25px;
-      font-size: 13px;
+      margin-top: 18px;
+      font-size: 14px;
       text-align: right;
     }
 
+    /* Responsive layout */
     @media (max-width: 600px) {
+      body {
+        margin: 30px auto;
+      }
+
       .media-gallery {
         grid-template-columns: 1fr;
       }
 
       .personal-gallery,
-      .book-movie-gallery {
+      .collection-gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .social-links {
+        gap: 12px;
       }
     }
 
     @media (max-width: 400px) {
       .personal-gallery,
-      .book-movie-gallery {
+      .collection-gallery {
         grid-template-columns: 1fr;
       }
     }
@@ -224,264 +255,281 @@
 
 <body id="top">
 
-  <!-- Main Academic Navigation -->
-  <nav>
+  <!-- Main Navigation -->
+  <nav class="main-nav">
     <a href="index.html">Home</a>
     <a href="research.html">Research</a>
     <a href="teaching.html">Teaching</a>
   </nav>
 
-  <h1>Aastha Pudasainee</h1>
+  <!-- Profile -->
+  <header>
+    <h1>Aastha Pudasainee</h1>
 
-  <p>
-    <strong>
-      Third-Year PhD Student, Department of Economics,
-      University of Nevada, Reno
-    </strong>
-  </p>
+    <p class="professional-brand">
+      Environmental Compliance Economist
+    </p>
 
-  <img
-    class="profile-photo"
-    src="IMG_8344.PNG"
-    alt="Aastha Pudasainee"
-  >
+    <p class="academic-title">
+      <strong>
+        Third-Year PhD Student, Department of Economics,
+        University of Nevada, Reno
+      </strong>
+    </p>
 
-  <div class="icon-links">
-
-    <a
-      href="https://scholar.google.com/citations?user=o7yaZkcAAAAJ&hl=en"
-      target="_blank"
-      rel="noopener noreferrer"
-      title="Google Scholar"
+    <img
+      src="IMG_8344.PNG"
+      alt="Aastha Pudasainee"
+      class="profile-image"
     >
-      <img
-        src="96351903-818a8b00-1084-11eb-96f6-3a931d66fff6.png"
-        alt="Google Scholar"
-      >
-    </a>
 
-    <a href="mailto:apudasainee@unr.edu" title="Email">
-      <img src="images.jpeg" alt="Email">
-    </a>
+    <div class="social-links">
 
-    <a
-      href="https://www.linkedin.com/in/aastha-pudasainee"
-      target="_blank"
-      rel="noopener noreferrer"
-      title="LinkedIn"
-    >
-      <img src="Linkedin.png" alt="LinkedIn">
-    </a>
+      <a href="https://scholar.google.com/citations?user=o7yaZkcAAAAJ&hl=en"
+         target="_blank">
+        <img src="96351903-818a8b00-1084-11eb-96f6-3a931d66fff6.png"
+             alt="Google Scholar">
+        Google Scholar
+      </a>
 
-    <a
-      href="Aastha_Pudasainee_CurriculumVitae.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-      title="Curriculum Vitae"
-    >
-      <img src="images-2.png" alt="Curriculum Vitae">
-    </a>
+      <a href="mailto:apudasainee@unr.edu">
+        <img src="images.jpeg" alt="Email">
+        Email
+      </a>
 
-  </div>
+      <a href="https://www.linkedin.com/in/aastha-pudasainee"
+         target="_blank">
+        <img src="Linkedin.png" alt="LinkedIn">
+        LinkedIn
+      </a>
 
-  <p>
-    I am an environmental and resource economics researcher focusing on
-    environmental compliance, wastewater regulation, weather–hydrology
-    interactions, and critical mineral supply chains. My work combines
-    econometric analysis with big data analytics, spatial data integration,
-    geospatial modeling, and environmental data engineering to examine
-    complex environmental and policy challenges.
-  </p>
+      <a href="Aastha_Pudasainee_CurriculumVitae.pdf"
+         target="_blank">
+        <img src="images-2.png" alt="Curriculum Vitae">
+        Curriculum Vitae
+      </a>
 
-  <!-- Second Navigation: Personal Interests -->
+    </div>
+  </header>
+
+  <!-- Introduction -->
+  <section>
+    <p>
+      I am an environmental and resource economics researcher focusing on
+      environmental compliance, wastewater regulation, weather–hydrology
+      interactions, and critical mineral supply chains. My work combines
+      econometric analysis with big data analytics, spatial data integration,
+      geospatial modeling, and environmental data engineering to examine
+      complex environmental and policy challenges.
+    </p>
+  </section>
+
+  <!-- Same-page Navigation -->
   <nav class="secondary-nav">
     <a href="#gallery">Photo Gallery</a>
     <a href="#books">Books I've Read</a>
     <a href="#movies">Movies I Enjoy</a>
-    <a href="#hobbies">Hobbies & Interests</a>
+    <a href="#hobbies">Hobbies &amp; Interests</a>
   </nav>
 
-  <h2>Research Interests</h2>
+  <!-- Research Interests -->
+  <section id="research-interests">
+    <h2>Research Interests</h2>
 
-  <p>
-    Environmental and Resource Economics,
-    Environmental Compliance,
-    Water Quality Regulation,
-    Critical Mineral Supply Chains,
-    Big Data Analytics,
-    Spatial Data Integration,
-    Geospatial Modeling,
-    Environmental Data Engineering,
-    Applied Econometrics,
-    and Public Policy.
-  </p>
+    <p>
+      Environmental and Resource Economics, Environmental Compliance,
+      Water Quality Regulation, Critical Mineral Supply Chains,
+      Big Data Analytics, Spatial Data Integration, Geospatial Modeling,
+      Environmental Data Engineering, Applied Econometrics, and Public Policy.
+    </p>
+  </section>
 
-  <h2>Leadership &amp; Professional Service</h2>
+  <!-- Leadership -->
+  <section id="leadership">
+    <h2>Leadership &amp; Professional Service</h2>
 
-  <ul>
-    <li>
-      <strong>Chair-Elect</strong>,
-      Graduate Student Section (GSS),
-      Agricultural &amp; Applied Economics Association (AAEA),
-      2026–2027.
-      <br>
-      <em>
-        Elected to help lead initiatives supporting graduate student
-        engagement, professional development, networking, and
-        representation within the AAEA.
-      </em>
-    </li>
-  </ul>
+    <ul>
+      <li>
+        <strong>Chair-Elect</strong>, Graduate Student Section (GSS),
+        Agricultural &amp; Applied Economics Association (AAEA), 2026–2027.
+        <br>
+        <em>
+          Elected to help lead initiatives supporting graduate student
+          engagement, professional development, networking, and representation
+          within the AAEA.
+        </em>
+      </li>
+    </ul>
+  </section>
 
-  <h2>Awards and Honors</h2>
+  <!-- Awards -->
+  <section id="awards">
+    <h2>Awards and Honors</h2>
 
-  <ul>
-    <li>
-      <strong>First Prize Winner</strong>,
-      3-Minute Thesis (3MT) Competition – SAGE Stage.
-      <br>
-      <em>
-        Recognized for outstanding research communication and
-        presentation excellence.
-      </em>
-    </li>
+    <ul>
+      <li>
+        <strong>First Prize Winner</strong>, 3-Minute Thesis (3MT)
+        Competition – SAGE Stage.
+        <br>
+        <em>
+          Recognized for outstanding research communication and
+          presentation excellence.
+        </em>
+      </li>
 
-    <li>
-      <strong>Finalist</strong>,
-      3-Minute Thesis (3MT) Competition – University of Nevada, Reno.
-    </li>
+      <li>
+        <strong>Finalist</strong>, 3-Minute Thesis (3MT) Competition –
+        University of Nevada, Reno.
+      </li>
 
-    <li>
-      <strong>Awardee</strong>,
-      Nevada WateReuse Research Grant 2026.
-      <br>
-      <em>
-        Competitive research grant supporting independent,
-        policy-relevant research on wastewater compliance.
-      </em>
-    </li>
-  </ul>
+      <li>
+        <strong>Awardee</strong>, Nevada WateReuse Research Grant, 2026.
+        <br>
+        <em>
+          Competitive research grant supporting independent,
+          policy-relevant research on wastewater compliance.
+        </em>
+      </li>
+    </ul>
+  </section>
 
-  <h2>Media &amp; Recognition</h2>
+  <!-- Media Recognition -->
+  <section id="media-recognition">
+    <h2>Media &amp; Recognition</h2>
 
-  <ul>
-    <li>
-      <strong>Student Spotlight</strong>,
-      Nevada Water Resources Association (NWRA).
-      <br>
-      <em>
-        Featured for research and contributions to water resources,
-        environmental economics, and natural resource policy.
-      </em>
-      <br>
-      <a
-        href="https://www.nvwra.org/student-of-the-month"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Read the Official Feature
-      </a>
-    </li>
+    <ul>
+      <li>
+        <strong>Student Spotlight, Nevada Water Resources Association
+        (NWRA).</strong>
+        <br>
+        <em>
+          Featured for research in water resources, environmental economics,
+          climate variability, wastewater compliance, and natural resource policy.
+        </em>
+        <br>
+        <a href="https://www.nvwra.org/student-of-the-month"
+           target="_blank">
+          Read the Official Feature
+        </a>
+      </li>
 
-    <li>
-      <strong>Media Coverage</strong>,
-      24 Ghanta Nepal, December 10, 2026.
-      <br>
-      <em>
-        Featured in a news article highlighting research in water resources,
-        environmental economics, wastewater compliance, and critical minerals
-        at the University of Nevada, Reno.
-      </em>
-      <br>
-      <a
-        href="https://24ghantanepal.com/article/nepali-economist-aastha-pudasainee-featured-in-us-student-spotlight-for-her-research-in-water-resources-and-environmental-economics"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Read the Article
-      </a>
-    </li>
+      <li>
+        <strong>Media Coverage, 24 Ghanta Nepal — December 10, 2026.</strong>
+        <br>
+        <em>
+          Featured in a news article highlighting research in water resources,
+          environmental economics, wastewater compliance, and critical minerals
+          at the University of Nevada, Reno.
+        </em>
+        <br>
+        <a href="https://24ghantanepal.com/article/nepali-economist-aastha-pudasainee-featured-in-us-student-spotlight-for-her-research-in-water-resources-and-environmental-economics"
+           target="_blank">
+          Read the Article
+        </a>
+      </li>
 
-    <li>
-      <strong>Media Coverage</strong>,
-      The Rising Nepal.
-      <br>
-      <em>
-        Featured in national news coverage recognizing research and
-        academic contributions.
-      </em>
-      <br>
-      <a
-        href="https://risingnepaldaily.com/news/89760"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Read the Article
-      </a>
-    </li>
-  </ul>
+      <li>
+        <strong>Media Coverage, Live Nepal Network — December 13, 2026.</strong>
+        <br>
+        <em>
+          Recognized for academic and research contributions in the United States,
+          including the NWRA Student Spotlight, environmental economics research,
+          and achievements at the University of Nevada, Reno.
+        </em>
+        <br>
+        <a href="https://www.livenepalnetwork.com/2026/12/13/26370/"
+           target="_blank">
+          Read the Article
+        </a>
+      </li>
 
-  <h2>Media Features</h2>
+      <li>
+        <strong>Media Coverage, The Rising Nepal.</strong>
+        <br>
+        <em>
+          Featured in national news coverage recognizing research and academic
+          contributions.
+        </em>
+        <br>
+        <a href="https://risingnepaldaily.com/news/89760"
+           target="_blank">
+          Read the Article
+        </a>
+      </li>
+    </ul>
+  </section>
 
-  <div class="media-gallery">
+  <!-- Media Features -->
+  <section id="media-features">
+    <h2>Media Features</h2>
 
-    <div class="media-item">
-      <img
-        src="Sharesanskar.png"
-        alt="ShareSanskar media feature"
-      >
-      <p><strong>ShareSanskar</strong></p>
+    <div class="media-gallery">
+
+      <div class="media-item">
+        <img src="Sharesanskar.png"
+             alt="ShareSanskar media feature">
+        <p><strong>ShareSanskar</strong></p>
+      </div>
+
+      <div class="media-item">
+        <img src="24HourPost.png"
+             alt="24 Hour Post media feature">
+        <p><strong>24 Hour Post</strong></p>
+      </div>
+
     </div>
+  </section>
 
-    <div class="media-item">
-      <img
-        src="24HourPost.png"
-        alt="24 Hour Post media feature"
-      >
-      <p><strong>24 Hour Post</strong></p>
-    </div>
-
-  </div>
-
-  <!-- Photo Gallery -->
+  <!-- Personal Photo Gallery -->
   <section id="gallery">
     <h2>Photo Gallery</h2>
 
     <p>
-      A collection of moments from research presentations, academic life,
-      travel, and experiences beyond the classroom.
+      A collection of moments from my academic journey, research activities,
+      travels, and experiences beyond the classroom.
     </p>
 
     <div class="personal-gallery">
 
-      <div class="personal-item">
-        <img src="presentation.jpg" alt="Research presentation">
-        <p><strong>Research & Presentations</strong></p>
+      <div>
+        <img src="presentation.jpg"
+             alt="Research presentation">
+        <p>Research &amp; Presentations</p>
       </div>
 
-      <div class="personal-item">
-        <img src="university.jpg" alt="University life">
-        <p><strong>Academic Life</strong></p>
+      <div>
+        <img src="university.jpg"
+             alt="University life">
+        <p>Academic Life</p>
       </div>
 
-      <div class="personal-item">
-        <img src="travel.jpg" alt="Travel experience">
-        <p><strong>Travel & Experiences</strong></p>
+      <div>
+        <img src="travel.jpg"
+             alt="Travel experiences">
+        <p>Travel &amp; Experiences</p>
       </div>
 
-      <div class="personal-item">
-        <img src="nature.jpg" alt="Nature and outdoor experiences">
-        <p><strong>Nature & Outdoors</strong></p>
+      <div>
+        <img src="nature.jpg"
+             alt="Nature and outdoors">
+        <p>Nature &amp; Outdoors</p>
       </div>
 
-      <div class="personal-item">
-        <img src="hobbies.jpg" alt="Personal interests">
-        <p><strong>Life Beyond Research</strong></p>
+      <div>
+        <img src="hobbies.jpg"
+             alt="Personal interests">
+        <p>Life Beyond Research</p>
+      </div>
+
+      <div>
+        <img src="conference.jpg"
+             alt="Academic conference">
+        <p>Conferences &amp; Networking</p>
       </div>
 
     </div>
 
-    <a class="back-to-top" href="#top">Back to top ↑</a>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
   </section>
 
   <!-- Books -->
@@ -489,30 +537,33 @@
     <h2>Books I've Read</h2>
 
     <p>
-      Books that have shaped my thinking, inspired curiosity,
-      or offered new perspectives.
+      Books are a way to explore new ideas, understand different perspectives,
+      and continue learning beyond academic research.
     </p>
 
-    <div class="book-movie-gallery">
+    <div class="collection-gallery">
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="book1.jpg" alt="Book cover">
-        <p><strong>Book Title</strong><br>Author</p>
+        <p><strong>Book Title One</strong></p>
+        <p>Author</p>
       </div>
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="book2.jpg" alt="Book cover">
-        <p><strong>Book Title</strong><br>Author</p>
+        <p><strong>Book Title Two</strong></p>
+        <p>Author</p>
       </div>
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="book3.jpg" alt="Book cover">
-        <p><strong>Book Title</strong><br>Author</p>
+        <p><strong>Book Title Three</strong></p>
+        <p>Author</p>
       </div>
 
     </div>
 
-    <a class="back-to-top" href="#top">Back to top ↑</a>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
   </section>
 
   <!-- Movies -->
@@ -520,53 +571,76 @@
     <h2>Movies I Enjoy</h2>
 
     <p>
-      Films I have enjoyed for their storytelling, ideas,
-      characters, and perspectives on life.
+      Films and storytelling offer a different way to explore human experiences,
+      relationships, culture, and society.
     </p>
 
-    <div class="book-movie-gallery">
+    <div class="collection-gallery">
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="movie1.jpg" alt="Movie poster">
-        <p><strong>Movie Title</strong></p>
+        <p><strong>Movie Title One</strong></p>
       </div>
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="movie2.jpg" alt="Movie poster">
-        <p><strong>Movie Title</strong></p>
+        <p><strong>Movie Title Two</strong></p>
       </div>
 
-      <div class="book-movie-item">
+      <div class="collection-item">
         <img src="movie3.jpg" alt="Movie poster">
-        <p><strong>Movie Title</strong></p>
+        <p><strong>Movie Title Three</strong></p>
       </div>
 
     </div>
 
-    <a class="back-to-top" href="#top">Back to top ↑</a>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
   </section>
 
   <!-- Hobbies -->
   <section id="hobbies">
     <h2>Hobbies &amp; Interests</h2>
 
-    <div class="hobby-section">
-      <p>
-        Outside academic life, this section is a space to share
-        personal interests, activities, and experiences.
-      </p>
+    <p>
+      Beyond research and academic life, I enjoy activities that encourage
+      curiosity, creativity, reflection, and well-being.
+    </p>
 
-      <ul>
-        <li>Reading and exploring new ideas</li>
-        <li>Yoga and mindfulness</li>
-        <li>Swimming and outdoor activities</li>
-        <li>Travel and discovering new places</li>
-        <li>Enjoying films and storytelling</li>
-      </ul>
-    </div>
+    <ul>
+      <li>Reading books and exploring new ideas.</li>
+      <li>Yoga, mindfulness, and meditation.</li>
+      <li>Swimming and outdoor activities.</li>
+      <li>Traveling and discovering new places.</li>
+      <li>Watching films and exploring storytelling.</li>
+      <li>Learning about culture, society, and different perspectives.</li>
+    </ul>
 
-    <a class="back-to-top" href="#top">Back to top ↑</a>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
   </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      © 2026 Aastha Pudasainee. All rights reserved.
+    </p>
+
+    <p>
+      Department of Economics<br>
+      University of Nevada, Reno
+    </p>
+
+    <p>
+      <a href="mailto:apudasainee@unr.edu">Contact</a>
+      |
+      <a href="https://www.linkedin.com/in/aastha-pudasainee"
+         target="_blank">LinkedIn</a>
+      |
+      <a href="https://scholar.google.com/citations?user=o7yaZkcAAAAJ&hl=en"
+         target="_blank">Google Scholar</a>
+    </p>
+
+    <a href="#top">↑ Back to top</a>
+  </footer>
 
 </body>
 </html>
