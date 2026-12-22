@@ -15,10 +15,12 @@
       line-height: 1.6;
       color: #222;
       padding: 0 20px;
+      text-align: justify;
     }
 
     nav {
       margin-bottom: 30px;
+      text-align: left;
     }
 
     nav a {
@@ -34,11 +36,13 @@
 
     h1 {
       margin-bottom: 5px;
+      text-align: left;
     }
 
     h2 {
       margin-top: 40px;
       color: #003366;
+      text-align: left;
     }
 
     .profile-photo {
@@ -51,6 +55,7 @@
     .icon-links {
       margin-top: 15px;
       margin-bottom: 25px;
+      text-align: left;
     }
 
     .icon-links a {
@@ -72,8 +77,42 @@
       padding-left: 20px;
     }
 
+    li {
+      margin-bottom: 12px;
+    }
+
     a {
       color: #003366;
+    }
+
+    .media-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    .media-item {
+      text-align: center;
+    }
+
+    .media-item img {
+      width: 100%;
+      height: 280px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #f5f5f5;
+    }
+
+    .media-item p {
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .media-gallery {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -272,24 +311,27 @@
 
   </ul>
 
-<h2>Media &amp; Recognition</h2>
+  <h2>Media Features</h2>
 
-<div class="media-gallery">
+  <div class="media-gallery">
 
-  <div class="media-item">
-    <img src="Sharesanskar.png"
-         alt="ShareSanskar feature">
-    <p><strong>ShareSanskar</strong></p>
+    <div class="media-item">
+      <img
+        src="Sharesanskar.png"
+        alt="ShareSanskar media feature"
+      >
+      <p><strong>ShareSanskar</strong></p>
+    </div>
+
+    <div class="media-item">
+      <img
+        src="24HourPost.png"
+        alt="24 Hour Post media feature"
+      >
+      <p><strong>24 Hour Post</strong></p>
+    </div>
+
   </div>
-
-  <div class="media-item">
-    <img src="24HourPost.png"
-         alt="24 Hour Post feature">
-    <p><strong>24 Hour Post</strong></p>
-  </div>
-
-</div>
 
 </body>
 </html>
-
