@@ -1,108 +1,366 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Research | Aastha Pudasainee</title>
+
   <style>
-    body{
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 20px;
+    }
+
+    body {
       font-family: Arial, sans-serif;
       max-width: 900px;
       margin: 60px auto;
+      padding: 0 20px;
       line-height: 1.6;
-      color:#222;
+      color: #222;
+      text-align: justify;
     }
-    nav a{
-      margin-right: 15px;
+
+    h1, h2, h3 {
+      color: #003366;
+      text-align: left;
+    }
+
+    h1 {
+      margin-top: 25px;
+    }
+
+    h2 {
+      margin-top: 38px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
       font-weight: bold;
-      color:#003366;
-      text-decoration:none;
+      color: #003366;
+      text-decoration: none;
     }
-    a{ color:#003366; text-decoration:none; }
-    a:hover{ text-decoration:underline; }
-    h1{ margin-top: 20px; }
-    h2{ margin-top: 35px; }
-    ul{ padding-left: 20px; }
+
+    a {
+      color: #003366;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #0077aa;
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 18px;
+    }
+
+    p {
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+
+    .research-item {
+      margin-bottom: 24px;
+    }
+
+    .research-item p {
+      margin-top: 8px;
+    }
+
+    .publication-title {
+      font-weight: bold;
+    }
+
+    .back-home {
+      margin-top: 40px;
+      display: inline-block;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding-top: 18px;
+      border-top: 1px solid #ddd;
+      color: #666;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 30px auto;
+      }
+    }
   </style>
 </head>
-<body>
+
+<body id="top">
 
 
-<h1>Research</h1>
 
-<p><strong>Research Areas:</strong> Environmental &amp; Resource Economics; Environmental Compliance Researcher; Regulatory Compliance &amp; Enforcement; Weather–Hydrology Interactions; Critical Mineral Supply Chains.</p>
+  <!-- Research Overview -->
+  <h1>Research</h1>
 
-<p>
-  <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=o7yaZkcAAAAJ" target="_blank">
-    Google Scholar: Publications &amp; Citation Record
-  </a>
-</p>
+  <section>
+    <p>
+      My research lies at the intersection of environmental and resource
+      economics, environmental compliance, water quality regulation,
+      climate-related risks, and critical mineral supply chains. I examine
+      how environmental conditions, regulatory institutions, and economic
+      incentives shape compliance behavior, enforcement outcomes,
+      industrial resilience, and natural resource management.
+    </p>
 
-<h2>Current Research</h2>
-<ul>
-  <li>
-    <strong>Effect of local and upstream watershed temperature and precipitation on wastewater compliance.</strong><br>
-    <em>Research Supervisors:</em> Dr. Levan Elbakidze and Dr. Michael H. Taylor.
-  </li>
-  <li>
-    <strong>Wastewater Compliance, Enforcement, and Supply-Chain Stability in the U.S. Critical Minerals Loop.</strong><br>
-    <em>Research Supervisor:</em> Dr. Michael H. Taylor.
-  </li>
-</ul>
+    <p>
+      My work combines applied econometrics, large-scale environmental
+      datasets, spatial data integration, Geographic Information Systems
+      (GIS), and geospatial modeling to address complex environmental
+      and economic policy questions.
+    </p>
 
-  <h2>Research Experience</h2>
+    <p>
+      <strong>Research Areas:</strong>
+      Environmental and Resource Economics; Environmental Compliance;
+      Regulatory Compliance and Enforcement; Wastewater Regulation;
+      Weather–Hydrology Interactions; Critical Mineral Supply Chains;
+      Industrial Resilience; Applied Econometrics; and Public Policy.
+    </p>
 
-<ul>
-  <li>
-    <strong>Graduate Research Assistant</strong>,
-    Nevada Tech Hub, University of Nevada, Reno (2025–Present)
-    <br>
-    Contributing to applied economics and supply chain research supporting
-    the development of a closed-loop lithium economy in Nevada. Research
-    activities include critical mineral supply chains, economic development,
-    industrial policy, and regional competitiveness.
-  </li>
-</ul>
+    <p>
+      <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=o7yaZkcAAAAJ"
+         target="_blank" rel="noopener noreferrer">
+        Google Scholar: Publications &amp; Citation Record
+      </a>
+    </p>
+  </section>
 
-<h2>Technical Reports & Applied Research</h2>
+  <!-- Current Research -->
+  <section id="current-research">
+    <h2>Current Research</h2>
 
-<ul>
+    <ul>
 
-  <li>
-    <strong>A Meta-Analysis of the Critical Mineral Supply Chain in the United States and Opportunities for Nevada in the Lithium Loop</strong>
-    (2025/26-05)
-    <br>
-    <strong>Authors:</strong> Robyn Brunscher, Minh Nguyen, Richard Bartholet,
-    Andrew Clutts, Ron Lembke, Jennifer Ott,
-    <strong>Aastha Pudasainee</strong>, and Frederick Steinmann.
-  </li>
+      <li class="research-item">
+        <strong>
+          Wastewater Compliance and the Hidden Economic and Environmental
+          Costs of Climate Change
+        </strong>
+        <br>
+        <em>Research Supervisors:</em>
+        Dr. Levan Elbakidze and Dr. Michael H. Taylor.
 
-  <li>
-    <strong>Economic Analysis of Nevada's Aerospace and Defense Sector</strong>
-    (In Progress)
-    <br>
-    Contributing to economic and industry analysis examining the role of the
-    aerospace and defense sector in Nevada's innovation ecosystem, workforce
-    development, and regional economic growth.
-  </li>
-</ul>
-<h2>Peer-Reviewed Publications</h2>
-<ul>
-  <li>
-    Malone, T., Swinton, S. M., <strong>Pudasainee, A.</strong>, &amp; Bonito, G. (2022).
-    <em>Economic Assessment of Morel (Morchella spp.) Foraging in Michigan, USA.</em> Economic Botany.
-  </li>
-  <li>
-    <strong>Pudasainee, A.</strong>, Chaulagai, T. R., Ghimire, Y. N., &amp; Chaulagain, B. P. (2018).
-    <em>Drivers of Transition from Export to Import of Rice in Nepal.</em> Nepalese Journal of Agricultural Sciences.
-  </li>
-  <li>
-    <strong>Pudasainee, A.</strong>, Pudasaini, U., &amp; Chaulagain, B. P. (2020).
-    <em>Prospects of ICT-Based Agricultural Technology in Nepal.</em> Nepalese Journal of Agricultural Sciences.
-  </li>
-</ul>
+        <p>
+          This research examines how weather variability, including local
+          and upstream watershed temperature and precipitation, affects
+          municipal wastewater compliance across the continental United
+          States. Using large-scale environmental and regulatory datasets,
+          the study investigates the economic and environmental consequences
+          of climate-related compliance challenges.
+        </p>
+      </li>
 
+      <li class="research-item">
+        <strong>
+          Wastewater Compliance, Enforcement, and Supply-Chain Stability
+          in the U.S. Critical Minerals Loop
+        </strong>
+        <br>
+        <em>Research Supervisor:</em>
+        Dr. Michael H. Taylor.
 
-<p><a href="index.html">← Back to Home</a></p>
+        <p>
+          This research explores the economic and regulatory dimensions
+          of wastewater compliance in the context of critical mineral
+          processing and domestic battery supply chains, with an emphasis
+          on environmental regulation, compliance costs, and industrial
+          resilience.
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- Research Experience -->
+  <section id="research-experience">
+    <h2>Research Experience</h2>
+
+    <ul>
+      <li class="research-item">
+        <strong>Graduate Research Assistant</strong>,
+        Nevada Tech Hub, University of Nevada, Reno (2025–Present).
+
+        <p>
+          Contributing to applied economics and supply-chain research
+          supporting the development of a closed-loop lithium economy
+          in Nevada. Research activities include critical mineral supply
+          chains, battery industry development, economic development,
+          industrial policy, regional competitiveness, and aerospace
+          and defense industry analysis.
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Technical Reports -->
+  <section id="technical-reports">
+    <h2>Technical Reports &amp; Applied Research</h2>
+
+    <ul>
+
+      <li class="research-item">
+        <strong>
+          Addressing Critical Battery Supply Chain Gaps: Evidence,
+          Stakeholder Perspectives, and Strategic Priorities for Nevada
+        </strong>
+        (2026).
+        <br>
+        <strong>Authors:</strong>
+        Minh Nguyen, Aastha Pudasainee, Ron Lembke,
+        Robyn Brunscher, and Frederick A. Steinmann.
+        <br>
+        <em>
+          University Center for Economic Development (UCED),
+          University of Nevada, Reno.
+        </em>
+        <br>
+        <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=o7yaZkcAAAAJ&citation_for_view=o7yaZkcAAAAJ:IjCSPb-OGe4C"
+           target="_blank" rel="noopener noreferrer">
+          View on Google Scholar
+        </a>
+      </li>
+
+      <li class="research-item">
+        <strong>
+          A Meta-Analysis of the Critical Mineral Supply Chain in the
+          United States and Opportunities for Nevada in the Lithium Loop
+        </strong>
+        (2025/26-05).
+        <br>
+        <strong>Authors:</strong>
+        Robyn Brunscher, Minh Nguyen, Richard Bartholet,
+        Andrew Clutts, Ron Lembke, Jennifer Ott,
+        Aastha Pudasainee, and Frederick Steinmann.
+        <br>
+        <em>
+          University Center for Economic Development (UCED),
+          University of Nevada, Reno.
+        </em>
+        <br>
+        <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=o7yaZkcAAAAJ&citation_for_view=o7yaZkcAAAAJ:UeHWp8X0CEIC"
+           target="_blank" rel="noopener noreferrer">
+          View on Google Scholar
+        </a>
+      </li>
+
+      <li class="research-item">
+        <strong>
+          A Comprehensive Examination of Nevada’s and California’s
+          Aerospace and Defense Industry Sector’s Value Network and
+          Supply Chain
+        </strong>
+        (2026).
+        <br>
+        <strong>Authors:</strong>
+        A. Pudasainee, M. Nguyen, B. Penticoff, and F. A. Steinmann.
+        <br>
+        <em>
+          University Center for Economic Development,
+          University of Nevada, Reno.
+        </em>
+
+        <p>
+          This applied research examines the aerospace and defense
+          industry value network and supply-chain relationships across
+          Nevada and California, with attention to regional economic
+          linkages, industry structure, and economic development.
+        </p>
+      </li>
+
+      <li class="research-item">
+        <strong>
+          Economic Analysis of Nevada's Aerospace and Defense Sector
+        </strong>
+        <em>(Related applied research project).</em>
+
+        <p>
+          Contributing to economic and industry analysis examining the
+          role of the aerospace and defense sector in Nevada's innovation
+          ecosystem, workforce development, and regional economic growth.
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- Peer-Reviewed Publications -->
+  <section id="publications">
+    <h2>Peer-Reviewed Publications</h2>
+
+    <ul>
+
+      <li>
+        Malone, T., Swinton, S. M.,
+        <strong>Pudasainee, A.</strong>, &amp; Bonito, G. (2022).
+        <em>
+          Economic Assessment of Morel (Morchella spp.) Foraging
+          in Michigan, USA.
+        </em>
+        Economic Botany.
+      </li>
+
+      <li>
+        <strong>Pudasainee, A.</strong>, Chaulagai, T. R.,
+        Ghimire, Y. N., &amp; Chaulagain, B. P. (2018).
+        <em>
+          Drivers of Transition from Export to Import of Rice in Nepal.
+        </em>
+        Nepalese Journal of Agricultural Sciences.
+      </li>
+
+      <li>
+        <strong>Pudasainee, A.</strong>, Pudasaini, U.,
+        &amp; Chaulagain, B. P. (2020).
+        <em>
+          Prospects of ICT-Based Agricultural Technology in Nepal.
+        </em>
+        Nepalese Journal of Agricultural Sciences.
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- Back to Home -->
+  <p class="back-home">
+    <a href="index.html">← Back to Home</a>
+  </p>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Aastha Pudasainee</p>
+    <p>
+      Department of Economics<br>
+      University of Nevada, Reno
+    </p>
+  </footer>
 
 </body>
 </html>
