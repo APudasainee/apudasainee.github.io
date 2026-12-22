@@ -162,19 +162,20 @@
       text-align: center;
     }
 
-    /* Personal photo gallery */
+    /* Larger personal photo gallery */
     .personal-gallery {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-      margin-top: 20px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 25px;
     }
 
     .personal-gallery img {
       width: 100%;
-      height: 190px;
-      object-fit: cover;
+      height: 280px;
+      object-fit: contain;
       border-radius: 8px;
+      background: #f5f5f5;
     }
 
     /* Footer */
@@ -205,17 +206,15 @@
       }
 
       .personal-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
+      }
+
+      .personal-gallery img {
+        height: 300px;
       }
 
       .social-links {
         gap: 12px;
-      }
-    }
-
-    @media (max-width: 400px) {
-      .personal-gallery {
-        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -466,11 +465,11 @@
       <img src="Cert.jpg"
            alt="Certificate and academic recognition">
 
-     <img src="Travel.jpg"
-     alt="Travel experience">
+      <img src="Travel.jpg"
+           alt="Travel experience">
 
       <img src="Awards.jpg"
-     alt="Awards and recognition">
+           alt="Awards and recognition">
     </div>
 
     <a class="back-to-top" href="#top">↑ Back to top</a>
@@ -488,9 +487,6 @@
     <ul>
       <li>Reading and exploring new ideas.</li>
       <li>Learning about culture, society, and different perspectives.</li>
-      <li>Traveling and discovering new places.</li>
-      <li>Yoga, mindfulness, and meditation.</li>
-      <li>Swimming and spending time outdoors.</li>
       <li>Watching films and enjoying storytelling.</li>
     </ul>
 
