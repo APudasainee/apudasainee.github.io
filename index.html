@@ -34,6 +34,34 @@
       text-decoration: underline;
     }
 
+    .secondary-nav {
+      margin: 25px 0 35px;
+      padding: 12px 0;
+      border-top: 1px solid #ddd;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      justify-content: flex-start;
+    }
+
+    .secondary-nav a {
+      font-size: 14px;
+      font-weight: bold;
+      color: #555;
+      text-decoration: none;
+    }
+
+    .secondary-nav a:hover {
+      color: #003366;
+      text-decoration: underline;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 20px;
+    }
+
     h1 {
       margin-bottom: 5px;
       text-align: left;
@@ -41,6 +69,11 @@
 
     h2 {
       margin-top: 40px;
+      color: #003366;
+      text-align: left;
+    }
+
+    h3 {
       color: #003366;
       text-align: left;
     }
@@ -109,16 +142,89 @@
       text-align: center;
     }
 
+    .personal-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .personal-item {
+      text-align: left;
+    }
+
+    .personal-item img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .personal-item p {
+      font-size: 14px;
+      text-align: left;
+      margin-top: 6px;
+    }
+
+    .book-movie-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 20px;
+    }
+
+    .book-movie-item {
+      text-align: center;
+    }
+
+    .book-movie-item img {
+      width: 100%;
+      max-width: 150px;
+      height: 190px;
+      object-fit: contain;
+      border-radius: 5px;
+    }
+
+    .book-movie-item p {
+      font-size: 14px;
+      text-align: center;
+      margin-top: 7px;
+    }
+
+    .hobby-section {
+      margin-bottom: 30px;
+    }
+
+    .back-to-top {
+      display: block;
+      margin-top: 25px;
+      font-size: 13px;
+      text-align: right;
+    }
+
     @media (max-width: 600px) {
       .media-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .personal-gallery,
+      .book-movie-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 400px) {
+      .personal-gallery,
+      .book-movie-gallery {
         grid-template-columns: 1fr;
       }
     }
   </style>
 </head>
 
-<body>
+<body id="top">
 
+  <!-- Main Academic Navigation -->
   <nav>
     <a href="index.html">Home</a>
     <a href="research.html">Research</a>
@@ -187,6 +293,14 @@
     complex environmental and policy challenges.
   </p>
 
+  <!-- Second Navigation: Personal Interests -->
+  <nav class="secondary-nav">
+    <a href="#gallery">Photo Gallery</a>
+    <a href="#books">Books I've Read</a>
+    <a href="#movies">Movies I Enjoy</a>
+    <a href="#hobbies">Hobbies & Interests</a>
+  </nav>
+
   <h2>Research Interests</h2>
 
   <p>
@@ -222,7 +336,6 @@
   <h2>Awards and Honors</h2>
 
   <ul>
-
     <li>
       <strong>First Prize Winner</strong>,
       3-Minute Thesis (3MT) Competition – SAGE Stage.
@@ -247,13 +360,11 @@
         policy-relevant research on wastewater compliance.
       </em>
     </li>
-
   </ul>
 
   <h2>Media &amp; Recognition</h2>
 
   <ul>
-
     <li>
       <strong>Student Spotlight</strong>,
       Nevada Water Resources Association (NWRA).
@@ -308,7 +419,6 @@
         Read the Article
       </a>
     </li>
-
   </ul>
 
   <h2>Media Features</h2>
@@ -332,6 +442,131 @@
     </div>
 
   </div>
+
+  <!-- Photo Gallery -->
+  <section id="gallery">
+    <h2>Photo Gallery</h2>
+
+    <p>
+      A collection of moments from research presentations, academic life,
+      travel, and experiences beyond the classroom.
+    </p>
+
+    <div class="personal-gallery">
+
+      <div class="personal-item">
+        <img src="presentation.jpg" alt="Research presentation">
+        <p><strong>Research & Presentations</strong></p>
+      </div>
+
+      <div class="personal-item">
+        <img src="university.jpg" alt="University life">
+        <p><strong>Academic Life</strong></p>
+      </div>
+
+      <div class="personal-item">
+        <img src="travel.jpg" alt="Travel experience">
+        <p><strong>Travel & Experiences</strong></p>
+      </div>
+
+      <div class="personal-item">
+        <img src="nature.jpg" alt="Nature and outdoor experiences">
+        <p><strong>Nature & Outdoors</strong></p>
+      </div>
+
+      <div class="personal-item">
+        <img src="hobbies.jpg" alt="Personal interests">
+        <p><strong>Life Beyond Research</strong></p>
+      </div>
+
+    </div>
+
+    <a class="back-to-top" href="#top">Back to top ↑</a>
+  </section>
+
+  <!-- Books -->
+  <section id="books">
+    <h2>Books I've Read</h2>
+
+    <p>
+      Books that have shaped my thinking, inspired curiosity,
+      or offered new perspectives.
+    </p>
+
+    <div class="book-movie-gallery">
+
+      <div class="book-movie-item">
+        <img src="book1.jpg" alt="Book cover">
+        <p><strong>Book Title</strong><br>Author</p>
+      </div>
+
+      <div class="book-movie-item">
+        <img src="book2.jpg" alt="Book cover">
+        <p><strong>Book Title</strong><br>Author</p>
+      </div>
+
+      <div class="book-movie-item">
+        <img src="book3.jpg" alt="Book cover">
+        <p><strong>Book Title</strong><br>Author</p>
+      </div>
+
+    </div>
+
+    <a class="back-to-top" href="#top">Back to top ↑</a>
+  </section>
+
+  <!-- Movies -->
+  <section id="movies">
+    <h2>Movies I Enjoy</h2>
+
+    <p>
+      Films I have enjoyed for their storytelling, ideas,
+      characters, and perspectives on life.
+    </p>
+
+    <div class="book-movie-gallery">
+
+      <div class="book-movie-item">
+        <img src="movie1.jpg" alt="Movie poster">
+        <p><strong>Movie Title</strong></p>
+      </div>
+
+      <div class="book-movie-item">
+        <img src="movie2.jpg" alt="Movie poster">
+        <p><strong>Movie Title</strong></p>
+      </div>
+
+      <div class="book-movie-item">
+        <img src="movie3.jpg" alt="Movie poster">
+        <p><strong>Movie Title</strong></p>
+      </div>
+
+    </div>
+
+    <a class="back-to-top" href="#top">Back to top ↑</a>
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies">
+    <h2>Hobbies &amp; Interests</h2>
+
+    <div class="hobby-section">
+      <p>
+        Outside academic life, this section is a space to share
+        personal interests, activities, and experiences.
+      </p>
+
+      <ul>
+        <li>Reading and exploring new ideas</li>
+        <li>Yoga and mindfulness</li>
+        <li>Swimming and outdoor activities</li>
+        <li>Travel and discovering new places</li>
+        <li>Enjoying films and storytelling</li>
+      </ul>
+    </div>
+
+    <a class="back-to-top" href="#top">Back to top ↑</a>
+  </section>
 
 </body>
 </html>
