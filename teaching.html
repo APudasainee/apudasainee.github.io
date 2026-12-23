@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,13 +35,38 @@
       text-decoration: underline;
     }
 
-    ul {
-      padding-left: 20px;
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f5f8;
+      color: #003366;
+    }
+
+    td:first-child {
+      width: 35%;
     }
 
     .back-home {
       display: inline-block;
       margin-top: 35px;
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        padding: 10px 8px;
+        font-size: 14px;
+      }
     }
   </style>
 </head>
@@ -59,48 +83,64 @@ office hours, and student mentoring.
 
 <h2>University of Nevada, Reno</h2>
 
-<ul>
-  <li>
-    <strong>Teaching Assistant</strong>, Spring 2025
-    <br>
-    Principles of Statistics; Principles of Microeconomics
-  </li>
-
-  <li>
-    <strong>Teaching Assistant</strong>, Fall 2024
-    <br>
-    Econometrics; Intermediate Microeconomics
-  </li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Position & Semester</th>
+      <th>Courses</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Teaching Assistant</strong><br>Spring 2025</td>
+      <td>Principles of Statistics<br>Principles of Microeconomics</td>
+    </tr>
+    <tr>
+      <td><strong>Teaching Assistant</strong><br>Fall 2024</td>
+      <td>Econometrics<br>Intermediate Microeconomics</td>
+    </tr>
+  </tbody>
+</table>
 
 <h2>Virginia Tech</h2>
 
-<ul>
-  <li>
-    <strong>Teaching Assistant</strong>, Fall 2023
-    <br>
-    Macroeconomics; Agribusiness; Entrepreneurship
-  </li>
-
-  <li>
-    <strong>Teaching Assistant — AAEC 3324</strong>, Fall 2022
-    <br>
-    Environment &amp; Sustainable Development Economics
-  </li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Position & Semester</th>
+      <th>Courses</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Teaching Assistant</strong><br>Fall 2023</td>
+      <td>Macroeconomics<br>Agribusiness<br>Entrepreneurship</td>
+    </tr>
+    <tr>
+      <td><strong>Teaching Assistant — AAEC 3324</strong><br>Fall 2022</td>
+      <td>Environment &amp; Sustainable Development Economics</td>
+    </tr>
+  </tbody>
+</table>
 
 <h2>Himalayan College of Agricultural Sciences and Technology (HICAST), Nepal</h2>
 
-<ul>
-  <li>
-    <strong>Instructor</strong>, 2020
-    <br>
-    Agricultural Resource and Marketing Management
-  </li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Position & Year</th>
+      <th>Courses</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Instructor</strong><br>2020</td>
+      <td>Agricultural Resource and Marketing Management</td>
+    </tr>
+  </tbody>
+</table>
 
 <a class="back-home" href="index.html">← Back to Home</a>
 
 </body>
 </html>
-
